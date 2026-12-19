@@ -1,5 +1,7 @@
 # PaySim | Fraud detection in mobile payments
 
+**English** · [Italiano](./README.it.md)
+
 **How many payments should a fraud analyst review?** On a test set of 16,000 simulated payments, a Decision Tree flagged 36 transactions and caught 15 of 21 frauds. Random Forest caught the same number in 38 reviews and performed best at ranking payments by risk.
 
 [View the notebook, confusion matrices and ROC curves](./PaySim_Fraud_Detection_NM.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/Nico3009/paysim-fraud-detection/blob/main/PaySim_Fraud_Detection_NM.ipynb) · [PaySim dataset](https://www.kaggle.com/datasets/ealaxi/paysim1)
@@ -56,4 +58,3 @@ The [notebook](./PaySim_Fraud_Detection_NM.ipynb) contains Italian explanations 
 ---
 
 **Nicola Martiradonna** · Master AMDP · Unitelma Sapienza · 2026
-
